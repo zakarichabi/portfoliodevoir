@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Développeur Web</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Notre CSS personnalisé -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#accueil">
+                <i class="bi bi-code-slash"></i> MonPortfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projets">Projets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#competences">Compétences</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1>Chabi Zakari Rafik</h1>
+                    <h2>Étudiant à l'Université de Moncton en Informatique appliquée</h2>
+                    <p>Futur ingénieure en robotique.</p>
+                    <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="pdp1c.jpg" alt="Photo de profil" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="section-projets">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            
+            <div class="row">
+                <!-- Projet 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card custom-card">
+                        <img src="projet1.jpg" class="card-img-top" alt="Projet 1">
+                      
+                        <div class="card-body">
+                            <h5 class="card-title">traducteur en code morse</h5>
+                            <p class="card-text">Traduire chaque lettre écrite en code Morse grâce à un son et un laser</p>
+                            <div class="mb-2">
+                                <span class="badge bg-primary">Arduino</span>
+                                <span class="badge bg-primary">Conception</span>
+                               
+                            </div>
+                
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card custom-card">
+                        <img src="projet2c.jpg"class="card-img-top" alt="Projet 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Robot mobile</h5>
+                            <p class="card-text">Conception et réalisation d'un robot mobile commandé à distance.</p>
+                            <div class="mb-2">
+                                <span class="badge bg-primary">Arduino</span>
+                                <span class="badge bg-primary">Conception</span>
+                            </div>
+                           
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card custom-card">
+                        <img src="projet3.JPG" class="card-img-top" alt="Projet 3">
+                        <div class="card-body">
+                            <h5 class="card-title">application web pour la gestion d'une société de nettoyage</h5>
+                            <p class="card-text">conception et réalisation d'une application web pour la gestion d'une société de nettoyage.</p>
+                            <div class="mb-2">
+                                <span class="badge bg-primary">Bootstrap</span>
+                                <span class="badge bg-primary">JavaScript</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section-competences">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Technologies</h4>
+                    <div class="competences-list">
+                        <span class="badge skill-badge">HTML5</span>
+                        <span class="badge skill-badge">CSS</span>
+                        <span class="badge skill-badge">JavaScript</span>
+                        <span class="badge skill-badge">Arduino</span>
+                        <span class="badge skill-badge">C++</span>
+                        <span class="badge skill-badge">MySQL</span>
+                        <span class="badge skill-badge">Git</span>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <h4>Niveau de compétences</h4>
+                    
+                    <div class="skill-item">
+                        <label>Programmation orientée objet</label>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 90%">90%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <label>Base de données</label>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 75%">75%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <label>Cryptographie</label>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 70%">70%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <label>Robotique</label>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 85%">85%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section-contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-moi</h2>
+            
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div class="contact-form">
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nom complet</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Informations de contact -->
+            <div class="row mt-5">
+                <div class="col-md-4 text-center contact-info">
+                    <i class="bi bi-envelope"></i>
+                    <h5>Email</h5>
+                    <p>zakarifut@email.com</p>
+                </div>
+                
+                <div class="col-md-4 text-center contact-info">
+                    <i class="bi bi-telephone"></i>
+                    <h5>Téléphone</h5>
+                    <p>+1(506) 603-4840</p>
+                </div>
+                
+                <div class="col-md-4 text-center contact-info">
+                    <i class="bi bi-geo-alt"></i>
+                    <h5>Localisation</h5>
+                    <p>moncton, N-B, Canada</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+            <p>&copy; 2025 Chabi Zakari Rafik. Tous droits réservés.</p>
+       
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script pour la navbar -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
